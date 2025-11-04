@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>login 로그인 화면이 메인 + 회원가입을 여기에</title>
+</head>
+<body>
+    <form action="/board/login_process" method="post">
+        <div>
+            <input type="text" id="user_id" name="user_id" placeholder="아이디 : "><br>
+            <div id="loginIderrorMessage" class="message"></div>
+        </div>
+        <div>
+            <input type="password" id="user_pw" name="user_pw" placeholder="비밀번호 : "><br>
+            <div id="loginPassworderrorMessage" class="message"></div>
+            <div th:if="${loginErrorMessage}">
+                <p style="color: red; display: inline;" th:text="${loginErrorMessage}"></p>
+            </div>
+        </div>
+        <input type="submit" id="login_submit_button" value="로그인"> <br>
+    </form>
+    <a href="/board/signup">회원이 아니라면? 회원가입하기</a>
+    <script src="/js/checkLoginEffectiveness.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

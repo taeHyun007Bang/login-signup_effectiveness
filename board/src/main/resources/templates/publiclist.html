@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <table>
+        <tr th:each="board: ${boardList}"><!--for each 문을 돌면서 boardList에 있는 값을 하나씩꺼내 board 변수에 넣어줌-->
+            <td th:text="${board.id}"></td>
+            <td> <a th:href="@{|/board/${board.id}|}" th:text="${board.boardTitle}"></a></td>
+            <td th:text="${board.boardWriter}"></td> &nbsp;&nbsp; <!--BoardDTO에서 엔티티를 DTO로 변환하고 그 변환된 값중에서 id. BoardWriter 등을 가져오는 코드-->
+            <td th:text="${board.boardHits}"></td>
+            <td th:text="${board.boardCategory}"></td>&nbsp;&nbsp;
+            <td th:text="${board.timeAgo}"></td>
+        </tr>
+    </table>
+
+</body>
+</html>

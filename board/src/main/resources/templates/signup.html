@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>회원가입</title>
+</head>
+<body>
+    <form action="/board/signup" method="post"> <!-- 이부분은 현재 signup페이지를 켜질때를 윈한게 아니라 action즉 이 페이지에서 버튼을 누르면 post로 보내진다는뜻 이 부분이 없어도 signup 페이지는 켜짐-->
+        <div>
+            <label for="userLoginId">아이디</label>
+            <input type="text" id="userLoginId" name="userLoginId" ><br>
+            <div id="idMessage" class="messageId"></div>
+        </div>
+        <div>
+            <label for="userLoginPassword">비밀번호</label>
+            <input type="password" id="userLoginPassword" name="userLoginPassword" ><br>
+            <div id="passwordMessage" class="messagePassword"></div>
+        </div>
+        <div>
+            <label for="userEmail">이메일</label>
+            <input type="email" id="userEmail" name="userEmail" ><br><br>
+            <div id="emailMessage" class="messageEmail"></div>
+        </div>
+        <div>
+            <label for="userNickname">닉네임</label>
+            <input type="text" id="userNickname" name="userNickname" ><br><br>
+            <div id="nicknameMessage" class="messageNickname"></div>
+        </div>
+        <input type="submit" id="signup_submit_Button" value="회원가입">
+    </form>
+
+    <script src="/js/checkSignupEffectiveness.js"></script>
+</body>
+</html>
+
+
+

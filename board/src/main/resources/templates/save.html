@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>storage</title>
+</head>
+<body>
+<form action="/board/save" method="post">
+    <label>
+    <input type="text" name="boardWriter" placeholder="작성자: "><br><!-- 작성자는 로그인후에 설정된 닉네임을 넘기면 되서 작성자를 받을필요가 필요 X -->
+    <input type="text" name="boardTitle" placeholder="제목: "> <br>
+    <textarea name="boardContents" cols="50" rows="20" placeholder="본문 내용"></textarea> <br>
+
+    <select name =boardCategory>
+        <option value="웃음">웃음</option>
+        <option value="행복">행복</option>
+        <option value="따뜻함">따스함</option>
+    </select>
+    </label>
+    <input type="submit" value="작성하기">
+</form>
+</body>
+</html>

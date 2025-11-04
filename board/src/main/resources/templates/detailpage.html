@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    제목 : <div style="display: inline" th:text="${board.boardTitle}"></div> &nbsp;&nbsp;&nbsp;
+    조회수 : <div style="display: inline" th:text="${board.boardHits}"></div>
+    <br>
+    카테고리 : <div style="display: inline" th:text="${board.boardCategory}"></div>
+    <div th:text="${board.boardContents}"></div>
+</body>
+</html>
